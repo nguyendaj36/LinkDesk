@@ -1,0 +1,127 @@
+<resources>
+    <string name="app_name">LinkDesk</string>
+
+    <!-- Navigation -->
+    <string name="nav_connect">Kết nối</string>
+    <string name="nav_remote">Điều khiển</string>
+    <string name="nav_transfer">Truyền tải</string>
+    <string name="nav_settings">Cài đặt</string>
+
+    <!-- Connect Screen -->
+    <string name="connect_hero_title">Cầu nối Điện thoại &amp; PC</string>
+    <string name="connect_hero_subtitle">Điều khiển từ xa và đồng bộ ảnh, video, tệp, văn bản qua mạng Wi-Fi nội bộ</string>
+    <string name="server_status_running">Máy chủ điện thoại đang bật</string>
+    <string name="server_status_stopped">Máy chủ điện thoại đang tắt</string>
+    <string name="server_browser_hint">Mở địa chỉ này trên trình duyệt PC để truyền dữ liệu ngay không cần cài phần mềm:</string>
+    <string name="action_copy_url">Sao chép địa chỉ</string>
+    <string name="action_start_server">Bật máy chủ</string>
+    <string name="action_stop_server">Tắt máy chủ</string>
+    <string name="action_scan_pc">Quét PC trong mạng</string>
+    <string name="action_scanning">Đang quét mạng LAN…</string>
+    <string name="action_manual_connect">Nhập IP PC</string>
+    <string name="action_pc_agent_guide">Cài Agent PC</string>
+    <string name="action_disconnect">Ngắt kết nối</string>
+    <string name="action_connect">Kết nối</string>
+    <string name="connected_to_pc">Đã kết nối PC</string>
+    <string name="not_connected_pc">Chưa kết nối PC Agent</string>
+    <string name="discovered_pcs_title">PC phát hiện trong mạng LAN</string>
+    <string name="saved_pcs_title">PC đã lưu</string>
+    <string name="no_saved_pcs">Chưa có máy tính nào được lưu. Quét mạng LAN hoặc nhập địa chỉ IP thủ công để kết nối.</string>
+    <string name="manual_dialog_title">Kết nối PC thủ công</string>
+    <string name="label_pc_name">Tên máy tính (tùy chọn)</string>
+    <string name="label_pc_ip">Địa chỉ IP máy tính</string>
+    <string name="label_pc_port">Cổng kết nối</string>
+    <string name="label_pin">Mã PIN ghép nối (nếu có)</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_save_connect">Lưu &amp; Kết nối</string>
+
+    <!-- PC Agent Guide Dialog -->
+    <string name="pc_guide_title">Thiết lập kết nối phía PC</string>
+    <string name="pc_guide_web_title">Cách 1: Truyền file nhanh qua trình duyệt (Không cần cài đặt)</string>
+    <string name="pc_guide_web_desc">Kết nối điện thoại và PC chung Wi-Fi, sau đó mở địa chỉ Web Portal của điện thoại trên Chrome/Edge/Safari của PC để kéo thả video, ảnh, tệp tin và văn bản hai chiều.</string>
+    <string name="pc_guide_agent_title">Cách 2: Cài LinkDesk PC Agent (Điều khiển chuột, bàn phím &amp; đồng bộ hai chiều)</string>
+    <string name="pc_guide_agent_desc">Tải hoặc sao chép mã nguồn Python dưới đây lưu thành linkdesk_agent.py trên PC, cài thư viện và chạy để điện thoại tự động quét thấy và điều khiển PC:</string>
+    <string name="action_copy_script">Sao chép mã Python</string>
+    <string name="action_share_script">Chia sẻ tệp .py</string>
+
+    <!-- Remote Control Screen -->
+    <string name="remote_tab_touchpad">Chuột</string>
+    <string name="remote_tab_keyboard">Bàn phím</string>
+    <string name="remote_tab_media">Đa phương tiện</string>
+    <string name="remote_offline_banner">Cần kết nối PC Agent để điều khiển chuột, bàn phím và hệ thống PC.</string>
+    <string name="action_go_connect">Đi tới Kết nối</string>
+    <string name="touchpad_hint">Chạm 1 ngón: Nhấp trái • Chạm 2 ngón: Nhấp phải • Kéo thanh bên phải: Cuộn trang</string>
+    <string name="btn_left_click">Chuột trái</string>
+    <string name="btn_middle_click">Giữa</string>
+    <string name="btn_right_click">Chuột phải</string>
+    <string name="btn_drag_lock">Giữ kéo</string>
+    <string name="keyboard_input_placeholder">Nhập văn bản cần gõ lên PC…</string>
+    <string name="action_send_to_pc">Gõ lên PC</string>
+    <string name="shortcuts_section_title">Phím tắt &amp; Điều hướng nhanh</string>
+    <string name="media_section_title">Trình phát &amp; Âm lượng</string>
+    <string name="system_section_title">Điều khiển hệ thống PC</string>
+    <string name="action_lock_pc">Khóa máy</string>
+    <string name="action_sleep_pc">Ngủ</string>
+    <string name="action_restart_pc">Khởi động lại</string>
+    <string name="action_shutdown_pc">Tắt máy</string>
+    <string name="action_screenshot_pc">Chụp màn hình PC</string>
+    <string name="action_open_url_pc">Mở URL trên PC</string>
+    <string name="confirm_power_title">Xác nhận thao tác nguồn PC</string>
+    <string name="confirm_shutdown_msg">Bạn có chắc muốn gửi lệnh TẮT MÁY tới máy tính đang kết nối không?</string>
+    <string name="confirm_restart_msg">Bạn có chắc muốn gửi lệnh KHỞI ĐỘNG LẠI tới máy tính đang kết nối không?</string>
+    <string name="action_confirm">Xác nhận</string>
+
+    <!-- Transfer Screen -->
+    <string name="transfer_quick_media">Ảnh &amp; Video</string>
+    <string name="transfer_quick_file">Chọn Tệp</string>
+    <string name="transfer_quick_text">Gửi Văn bản</string>
+    <string name="transfer_quick_clipboard">Clipboard</string>
+    <string name="save_location_label">Lưu tại:</string>
+    <string name="action_change_folder">Đổi thư mục</string>
+    <string name="filter_all">Tất cả</string>
+    <string name="filter_image">Ảnh</string>
+    <string name="filter_video">Video</string>
+    <string name="filter_file">Tệp tin</string>
+    <string name="filter_text">Văn bản</string>
+    <string name="transfer_empty_title">Chưa có dữ liệu trao đổi</string>
+    <string name="transfer_empty_subtitle">Gửi ảnh, video, tài liệu, văn bản tới PC hoặc tải lên từ trình duyệt PC vào thư mục bạn đã chọn.</string>
+    <string name="send_text_dialog_title">Gửi văn bản / liên kết sang PC</string>
+    <string name="send_text_placeholder">Nhập hoặc dán đoạn văn bản, ghi chú, đường dẫn…</string>
+    <string name="action_send_now">Gửi ngay</string>
+    <string name="direction_sent">Điện thoại → PC</string>
+    <string name="direction_received">PC → Điện thoại</string>
+    <string name="action_open_item">Mở</string>
+    <string name="action_copy_text">Sao chép</string>
+    <string name="action_delete_record">Xóa lịch sử</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_storage_title">Vị trí lưu dữ liệu</string>
+    <string name="settings_phone_folder">Thư mục lưu trên điện thoại</string>
+    <string name="settings_default_folder">Mặc định (Downloads/LinkDesk)</string>
+    <string name="settings_pick_folder">Chọn thư mục lưu trên máy</string>
+    <string name="settings_reset_folder">Khôi phục mặc định</string>
+    <string name="settings_organize_subfolders">Tự động phân loại thư mục con</string>
+    <string name="settings_organize_subfolders_desc">Tách riêng ảnh, video và tệp tin vào thư mục con Images / Videos / Files</string>
+    <string name="settings_pc_folder_title">Thư mục lưu trên PC</string>
+    <string name="settings_pc_folder_hint">Ví dụ: C:\\Users\\Admin\\Downloads\\LinkDesk hoặc ~/Downloads/LinkDesk</string>
+    <string name="action_sync_pc_folder">Áp dụng cho PC</string>
+    <string name="settings_network_title">Máy chủ nội bộ &amp; Bảo mật</string>
+    <string name="settings_device_name">Tên thiết bị hiển thị</string>
+    <string name="settings_server_port">Cổng Web Portal điện thoại</string>
+    <string name="settings_require_pin">Yêu cầu mã PIN khi PC truy cập</string>
+    <string name="settings_pin_code">Mã PIN ghép nối</string>
+    <string name="settings_regenerate_pin">Tạo PIN mới</string>
+    <string name="settings_remote_title">Tùy chỉnh điều khiển chuột</string>
+    <string name="settings_sensitivity">Độ nhạy bàn di chuột</string>
+    <string name="settings_natural_scroll">Cuộn tự nhiên (đảo chiều cuộn)</string>
+    <string name="settings_appearance_title">Giao diện</string>
+    <string name="settings_dark_mode">Chế độ tối (Obsidian Dark)</string>
+    <string name="settings_clear_history">Xóa toàn bộ lịch sử truyền tải</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_hero_banner">Minh họa cầu nối không dây giữa điện thoại và máy tính</string>
+    <string name="cd_empty_transfer">Minh họa trao đổi tệp tin giữa điện thoại và máy tính</string>
+    <string name="cd_pc_device">Thiết bị máy tính</string>
+    <string name="cd_phone_server">Máy chủ điện thoại</string>
+    <string name="cd_media_preview">Ảnh xem trước tệp đã truyền</string>
+</resources>

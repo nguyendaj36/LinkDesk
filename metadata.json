@@ -1,0 +1,6 @@
+{
+  "name": "LinkDesk",
+  "description": "Kết nối điện thoại với PC hai chiều qua mạng LAN: điều khiển chuột, bàn phím, đa phương tiện, truyền video, hình ảnh, tệp tin, văn bản và tùy chỉnh thư mục lưu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
